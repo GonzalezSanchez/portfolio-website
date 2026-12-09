@@ -121,4 +121,23 @@ PROJECTS = [
         },
         "live": True,
     },
+    {
+        "label": "Project 5",
+        "title": "Real-Time Intelligence",
+        "subtitle": "Microsoft Fabric",
+        "description": (
+            "Real-time path from the Kafka device gateway into Microsoft Fabric. An async Python "
+            "forwarder copies sensor events from Redpanda to an Eventstream with at-least-once "
+            "delivery. In the Eventhouse, an update policy splits each raw event into one row per "
+            "reading; a KQL function removes duplicates and adds asset context at query time from "
+            "an equipment hierarchy based on ISA-95 (site → area → room → equipment). A Real-Time "
+            "Dashboard shows the temperature per room."
+        ),
+        "tags": ["Python", "Microsoft Fabric", "Eventstream", "Eventhouse", "KQL", "Kafka"],
+        "image": {
+            "src": "/static/img/project5-fabric-dashboard.png",
+            "alt": "Fabric Real-Time Dashboard — temperature per room from simulated devices",
+        },
+        "note": "Validated end to end with simulated devices",
+    },
 ]
