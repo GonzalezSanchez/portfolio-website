@@ -1,0 +1,6 @@
+.git
+cv/
+.env
+.venv/
+__pycache__/
+temp/
