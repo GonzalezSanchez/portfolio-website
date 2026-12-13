@@ -21,9 +21,14 @@ async def index(request: Request):
 
 @app.get("/cv")
 async def cv_en():
-    return FileResponse(BASE_DIR / "static" / "gonzalez-sanchez-cv-en.html", media_type="text/html")
+    return FileResponse(BASE_DIR / "cv" / "gonzalez-sanchez-cv-en.html", media_type="text/html")
 
 
 @app.get("/cv/nl")
 async def cv_nl():
-    return FileResponse(BASE_DIR / "static" / "gonzalez-sanchez-cv-nl.html", media_type="text/html")
+    return FileResponse(BASE_DIR / "cv" / "gonzalez-sanchez-cv-nl.html", media_type="text/html")
+
+
+@app.get("/cv/style.css")
+async def cv_css():
+    return FileResponse(BASE_DIR / "cv" / "gonzalez-sanchez-cv.css", media_type="text/css")
